@@ -440,7 +440,7 @@ class AuthController extends BaseApiController
             return $this->successResponse(
                 $lang === 'hi'
                     ? 'लॉगिन सफल हुआ।'
-                    : 'Login successful',
+                    : 'Login successful test',
                 [
                     'user' => $this->mapUser($user),
                     'token' => $token,
