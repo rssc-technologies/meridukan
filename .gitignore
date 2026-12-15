@@ -1,0 +1,70 @@
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.testing
+
+# Logs
+*.log
+
+# Laravel storage - ignore generated files
+/storage/*.key
+/storage/pail
+/storage/logs/*
+!/storage/logs/.gitignore
+
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+/storage/framework/testing/*
+
+# Uploaded files and private data
+/storage/app/*
+!/storage/app/.gitignore
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/app/google/*.json
+
+# Dependencies
+/vendor
+/node_modules
+
+# Compiled frontend assets
+/public/build
+/public/hot
+/public/storage
+
+# IDE and editor files
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
+
+# PHPUnit
+.phpunit.result.cache
+/.phpunit.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Authentication and credentials
+/auth.json
+
+# Other files
+Homestead.json
+Homestead.yaml
+/vendor.zip
+
+# Miscellaneous
+*.swp
+*.swo

@@ -1,0 +1,6 @@
+[06-Jul-2026 07:46:33 UTC] PHP Fatal error:  Cannot use Illuminate\Support\Facades\Route as Route because the name is already in use in /home/mtu0c47tgr9u/public_html/Meridukan/routes/web.php on line 21
+[06-Jul-2026 07:46:51 UTC] PHP Fatal error:  Cannot use Illuminate\Support\Facades\Route as Route because the name is already in use in /home/mtu0c47tgr9u/public_html/Meridukan/routes/web.php on line 21
+[06-Jul-2026 07:46:52 UTC] PHP Fatal error:  Cannot use Illuminate\Support\Facades\Route as Route because the name is already in use in /home/mtu0c47tgr9u/public_html/Meridukan/routes/web.php on line 21
+[06-Jul-2026 07:47:09 UTC] PHP Fatal error:  Cannot use Illuminate\Support\Facades\Route as Route because the name is already in use in /home/mtu0c47tgr9u/public_html/Meridukan/routes/web.php on line 21
+[08-Jul-2026 08:41:17 UTC] PHP Fatal error:  Cannot use Carbon\Carbon as Carbon because the name is already in use in /home/mtu0c47tgr9u/public_html/Meridukan/app/Http/Controllers/Api/Shopkeeper/HomeController.php on line 12
+[08-Jul-2026 08:43:10 UTC] PHP Fatal error:  Cannot use Carbon\Carbon as Carbon because the name is already in use in /home/mtu0c47tgr9u/public_html/Meridukan/app/Http/Controllers/Api/Shopkeeper/HomeController.php on line 12
