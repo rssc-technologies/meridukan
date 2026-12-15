@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - master
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -21,15 +22,13 @@ jobs:
       - name: Deploy to MilesWeb
         uses: appleboy/ssh-action@v1.2.0
         with:
-          host: ${{ secrets.SSH_HOST }}
-          username: ${{ secrets.SSH_USERNAME }}
+          host: 45.199.139.29
+          username: rssctech1
+          port: 22
           key: ${{ secrets.SSH_PRIVATE_KEY }}
-          port: ${{ secrets.SSH_PORT }}
           fingerprint: ${{ secrets.SSH_FINGERPRINT }}
           script: |
             set -e
             cd "${{ secrets.PROJECT_PATH }}"
-
             git pull --ff-only origin master
-
             echo "Deployment successful"
